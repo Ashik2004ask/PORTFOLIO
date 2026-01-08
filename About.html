@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Me - Web Developer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(ellipse at bottom, #1e1e25, #00080e);
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Animated stars background */
+    .stars {
+      width: 100%;
+      height: 100vh;
+      background: url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 0;
+      animation: moveStars 200s linear infinite;
+    }
+
+    @keyframes moveStars {
+      0% { background-position: 0 0; }
+      100% { background-position: 5000px 5000px; }
+    }
+
+    /* Floating alien spaceship */
+    .spaceship {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 750px;
+      transform: translate(-50%, -50%);
+      animation: floatShip 4s ease-in-out infinite;
+      z-index: 1;
+      opacity: 0.8;
+    }
+
+    @keyframes floatShip {
+      0%, 100% { transform: translate(-50%, -50%) translateY(0px); }
+      50% { transform: translate(-50%, -50%) translateY(-20px); }
+    }
+
+    header {
+      text-align: center;
+      margin: 60px 20px 40px;
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #39ff14;
+      perspective: 1000px;
+     
+      text-shadow: 0 0 10px #39ff14, 0 0 20px #39ff14, 0 0 30px #39ff14;
+      animation: glowH1 2s infinite alternate;
+    }
+
+    @keyframes glowH1 {
+      from {
+        text-shadow: 0 0 10px #39ff14, 0 0 20px #39ff14;
+      }
+      to {
+        text-shadow: 0 0 20px #39ff14, 0 0 40px #39ff14;
+      }
+    }
+
+    header .title {
+      font-size: 1.2rem;
+      color: #fff;
+    }
+
+    section {
+      margin: 40px 20px;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    section h2 {
+      font-size: 1.5rem;
+      color: #39ff14;
+      margin-bottom: 10px;
+      border-left: 4px solid black;
+      padding-left: 10px;
+      text-shadow: 0 0 5px #39ff14;
+    }
+
+    section p, section ul {
+      font-size: 1rem;
+      color: #fff;
+    }
+
+    ul {
+      list-style: inside square;
+    }
+
+    .contact p {
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Stars Background -->
+  <div class="stars"></div>
+
+  <!-- Floating Spaceship -->
+  <img class="spaceship" src="C:\Users\mhmda\Downloads\spaceship1-removebg-preview.png" alt="Spaceship" />
+
+  <header>
+    <h1><span style="color: #fff;">Hi, I'm</span> Mohammed Ashik M</h1>
+    <p class="title">Frontend & Full-Stack Web Developer</p>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate web developer with a knack for creating beautiful, responsive, and functional websites.
+      I specialize in frontend technologies like HTML, CSS, JavaScript, and frameworks like React.
+      With a keen eye for design and attention to performance, I build user-friendly web experiences.
+    </p>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5, CSS3, JavaScript (ES6+)</li>
+      <li>React, Tailwind CSS, Bootstrap</li>
+      <li>Node.js, Express.js, MongoDB</li>
+      <li>Git, GitHub, Responsive Design</li>
+    </ul>
+  </section>
+
+  <section class="experience">
+    <h2>Experience</h2>
+    <p>
+      Over 3 years of experience building and deploying websites and web applications for clients and companies.
+      I’ve contributed to projects ranging from small portfolios to full-scale e-commerce platforms.
+    </p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: ashik@example.com</p>
+    <p>Portfolio: www.ashikdev.com</p>
+  </section>
+</body>
+</html>

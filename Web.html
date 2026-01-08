@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Development</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: black;
+      color: #ffffff;
+      overflow: hidden;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    /* Moving stars background */
+    .stars {
+      position: fixed;
+      width: 200%;
+      height: 200%;
+      background: url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      background-size: contain;
+      z-index: 0;
+      animation: animateStars 100s linear infinite;
+      opacity: 0.3;
+    }
+
+    @keyframes animateStars {
+      0% { transform: translate(0, 0); }
+      100% { transform: translate(-50%, -50%); }
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #00ffcc;
+      text-shadow: 0 0 10px #00ffcc;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="stars"></div>
+
+  <div class="content">
+    <h1>Web Development</h1>
+    <p>
+      Web development is the process of building and maintaining websites or web applications.
+      It involves a combination of frontend and backend technologies like HTML, CSS, JavaScript,
+      databases, and servers. Web developers use these tools to create functional, interactive,
+      and visually appealing digital experiences that work across all devices and browsers.
+    </p>
+    <p>
+      Modern web development emphasizes responsive design, performance optimization,
+      and accessibility to ensure the best user experience. Whether it's a personal portfolio,
+      a blog, or a large-scale business platform, web development plays a crucial role
+      in bringing ideas to life on the internet.
+    </p>
+  </div>
+
+</body>
+</html>
